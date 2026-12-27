@@ -1,4 +1,4 @@
-# Enterprise AI Knowledge Assistant
+# ComplianceRAG-Java — Enterprise AI Knowledge & Compliance RAG Platform
 
 Grounded Retrieval-Augmented Generation (RAG) platform built with **Java 17, Spring Boot 3, Spring Security (JWT), Apache PDFBox, PostgreSQL / pgvector, Google Gemini & Anthropic Claude APIs, and React + TypeScript**.
 
